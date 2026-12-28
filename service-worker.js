@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'refaat-quran-v1';
+const CACHE_NAME = 'refaat-quran-v2';
 const APP_SHELL = [
   '/',
   '/index.html',
