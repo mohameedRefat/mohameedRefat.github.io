@@ -9,3 +9,11 @@ body {
   background-size: cover;
   background-attachment: fixed;
 }
+
+.hero {
+  background-image:
+    linear-gradient(rgba(13, 34, 27, 0.38), rgba(13, 34, 27, 0.56)),
+    url("assets/background.jpeg");
+  background-position: center 36%;
+  background-size: cover;
+}
